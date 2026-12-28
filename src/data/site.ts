@@ -24,7 +24,6 @@ export const site = {
   email: 'ditoaryaputra1324@gmail.com',
   linkedin: 'https://www.linkedin.com/in/ditoaryap/',
   github: 'https://github.com/ditoaryap',
-  website: 'https://ditoaryap.my.id',
   skills: [
     'n8n', 'Google Apps Script', 'Excel VBA', 'Looker Studio', 'REST APIs',
     'WhatsApp / Telegram integrations', 'Next.js', 'React', 'Node.js', 'NestJS',
