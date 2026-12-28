@@ -19,8 +19,8 @@ export const journeyEntries: JourneyEntry[] = [
       en: 'Information Systems · Bachelor’s degree',
     },
     place: {
-      id: 'Universitas Gunadarma · IPK 3,61 / 4,00',
-      en: 'Universitas Gunadarma · GPA 3.61 / 4.00',
+      id: 'Universitas Gunadarma',
+      en: 'Universitas Gunadarma',
     },
     description: {
       id: 'Belajar membangun dasar sistem informasi, lalu memperluas minat ke UX dan pengembangan web.',
